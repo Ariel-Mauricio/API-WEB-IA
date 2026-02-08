@@ -1,0 +1,77 @@
+.chatbot {
+    display: none; /* Oculta el chatbot por defecto */
+    position: fixed;
+    bottom: 20px; /* Ajusta la separación desde el borde inferior */
+    right: 20px; /* Ajusta la separación desde el borde derecho */
+    width: 350px;
+    height: 500px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fff; /* Color de fondo del chatbox */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra para efecto flotante */
+    display: flex;
+    flex-direction: column; /* Organiza los elementos verticalmente */
+}
+
+.card-header {
+    background-color: #007bff; /* Color de fondo del encabezado */
+    color: #fff; /* Color del texto del encabezado */
+    padding: 10px;
+}
+
+.card-header .close-btn {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+.chatbox {
+    flex: 1; /* Expande el área de mensajes para llenar el espacio disponible */
+    overflow-y: auto; /* Permite el desplazamiento vertical */
+    padding: 10px;
+    margin: 0;
+    list-style: none;
+}
+
+.chat {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.outgoing {
+    text-align: right;
+    background-color: #e0f7fa;
+}
+
+.incoming {
+    text-align: left;
+    background-color: #fff;
+}
+
+.chat-input {
+    border-top: 1px solid #ddd;
+    padding: 10px;
+    background-color: #f9f9f9; /* Color de fondo para el área de entrada */
+    display: flex;
+    align-items: center; /* Centra verticalmente los botones en el área de entrada */
+}
+
+.input-group {
+    display: flex;
+    width: 100%; /* Ocupa el ancho completo del contenedor */
+}
+
+.input-group-append {
+    margin-left: 5px; /* Espacio entre el campo de texto y los botones */
+}
+
+.input-group .btn {
+    margin-left: 5px; /* Espacio entre los botones */
+}
+
+#message-input {
+    resize: none;
+    min-height: 50px;
+    flex: 1; /* Permite que el campo de entrada se expanda */
+}

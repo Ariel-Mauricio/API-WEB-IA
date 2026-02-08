@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../../OneDrive/Documentos/Nicepage Templates/Site2/images"
+		},
+		{
+			"path": "../../OneDrive/Documentos/Nicepage Templates/Site2/files"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "destino",
+		"liveServer.settings.port": 5501
+	}
+}
